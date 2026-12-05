@@ -140,7 +140,7 @@
 ---
 
 <div align="center">
-  <sub>Engineered with precision. Available for senior engineering challenges and architectural consulting.</sub>
+  <sub>Engineered with precision. Available for senior engineering challenges and architectural consulting..</sub>
 </div>
 
 <!-- 🎨 Profile Footer -->
