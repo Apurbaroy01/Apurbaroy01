@@ -64,7 +64,7 @@
 - 🔭 Currently building **distributed backend architectures** and **scalable Next.js/React applications**.
 - 🛠️ Core expertise in **TypeScript**, **Next.js**, **Node.js**, **PostgreSQL**, and **MongoDB**.
 - 🐳 Hands-on with **Docker**, **Nginx reverse proxies**, **Linux VPS environments**, and **CI/CD**.
-- 💡 Passionate about clean code principles, database indexing, caching layers, and high-availability systems.
+- 💡 Passionate about clean code principles, database indexing, caching layers, and high-availability systems..
 
 ---
 
